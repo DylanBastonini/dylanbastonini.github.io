@@ -18,8 +18,7 @@ b, strong, h1, h2, h3 { color: var(--g); }
 /* language switch: only the active block shows */
 .l { display: none; }
 html[data-lang="it"] .l[data-l="it"],
-html[data-lang="en"] .l[data-l="en"],
-html[data-lang="de"] .l[data-l="de"] { display: contents; }
+html[data-lang="en"] .l[data-l="en"] { display: contents; }
 html:not([data-lang]) .l[data-l="en"] { display: contents; }
 
 .top {
@@ -36,7 +35,7 @@ html:not([data-lang]) .l[data-l="en"] { display: contents; }
 .langs { color: var(--g3); font-size: 13px; white-space: nowrap; }
 .langs button { font: inherit; background: none; border: 0; color: var(--g2); cursor: pointer; padding: 0 4px; }
 .langs button:hover { color: var(--g); }
-html[data-lang="it"] [data-set="it"], html[data-lang="en"] [data-set="en"], html[data-lang="de"] [data-set="de"] { background: var(--g); color: #000; }
+html[data-lang="it"] [data-set="it"], html[data-lang="en"] [data-set="en"] { background: var(--g); color: #000; }
 
 main { display: block; max-width: 880px; margin: 0 auto; padding: 0 16px; }
 section { padding: 56px 0; border-bottom: 1px dashed var(--g3); }
